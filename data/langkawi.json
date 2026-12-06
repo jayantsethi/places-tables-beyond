@@ -1,0 +1,52 @@
+{
+  "id": "ritz-carlton-langkawi",
+  "title": "The Ritz-Carlton, Langkawi",
+  "territory": "Places",
+  "destination": {
+    "locality": "Langkawi",
+    "country": "Malaysia"
+  },
+  "status": "approved-for-publication",
+  "publicationApproved": true,
+  "perspectives": [
+    {
+      "theme": "Hospitality",
+      "observations": [
+        "Anticipatory service",
+        "Ocean views",
+        "Rock-cut dining table",
+        "Individual spa pods"
+      ],
+      "attribution": "shared first-hand conversation; no individual attribution"
+    },
+    {
+      "theme": "Dining and restoration",
+      "observations": [
+        "Curated vegetarian menus",
+        "Hammam",
+        "Infinity pool"
+      ],
+      "attribution": "shared first-hand conversation; no individual attribution"
+    }
+  ],
+  "media": [
+    "assets/images/coastal-table.webp",
+    "assets/images/dim-sum.webp",
+    "assets/images/dinner.webp",
+    "assets/images/mushroom-shaped-dish.webp",
+    "assets/images/ocean.webp",
+    "assets/images/rainforest.webp",
+    "assets/images/sunset.webp",
+    "assets/videos/beach.mp4",
+    "assets/videos/rainforest.mp4",
+    "assets/videos/spa-walkway.mp4"
+  ],
+  "commercialDisclosure": {
+    "funding": "self-funded",
+    "statement": "This experience was independently chosen and entirely self-funded."
+  },
+  "firstHand": true,
+  "perspectivePresentation": "editorial-themes",
+  "brandKitVersion": "1.1",
+  "editorialCopyStatus": "approved"
+}
