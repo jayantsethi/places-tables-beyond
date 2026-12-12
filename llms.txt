@@ -1,0 +1,12 @@
+# Places. Tables. Beyond.
+
+> Independent first-hand travel, gastronomy and lifestyle experiences through two perspectives.
+
+## Published experiences
+
+- [The Ritz-Carlton, Langkawi](https://placestablesbeyond.com/langkawi.html): Self-funded past stay in Malaysia; ocean views, service, vegetarian dining, hammam and Seven Wells Waterfall. Not a current inspection.
+- [Structured experience record](https://placestablesbeyond.com/data/langkawi.json): Approved public observations and disclosure.
+
+## Publication
+
+- [Homepage and editorial philosophy](https://placestablesbeyond.com/): Two Ways of Seeing.
