@@ -1,4 +1,4 @@
-# Proposed production policy; review release HTML is noindex.
+# Search crawler access policy.
 User-agent: *
 Allow: /
 

@@ -27,6 +27,17 @@
         "Infinity pool"
       ],
       "attribution": "shared first-hand conversation; no individual attribution"
+    },
+    {
+      "theme": "Travel preferences and value",
+      "observations": [
+        "Originally planned to explore Langkawi but chose to spend most of the stay at the resort",
+        "Both considered the stay worth the price and recommended it",
+        "Interest in returning to explore more of Langkawi balanced with interest in discovering new places",
+        "Did not go snorkelling",
+        "Visited Seven Wells Waterfall but did not enter the rock pools"
+      ],
+      "attribution": "shared first-hand conversation; differing preferences without individual attribution"
     }
   ],
   "media": [
@@ -48,7 +59,7 @@
   "firstHand": true,
   "perspectivePresentation": "editorial-themes",
   "brandKitVersion": "1.1",
-  "editorialCopyStatus": "approved",
+  "editorialCopyStatus": "founder-approved",
   "planningInformation": {
     "verifiedAgainstPublicSourcesOn": "2026-12-12",
     "distinction": "Researched current planning information; not a claim of firsthand use. Confirm current details with official sources.",
@@ -94,7 +105,7 @@
       {
         "name": "Hai Yan",
         "cuisine": "Chinese",
-        "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/dining/"
+        "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/experiences/planning-your-trip/"
       },
       {
         "name": "Horizon Lounge & Bar",
@@ -139,6 +150,6 @@
     "factType": "researched public planning facts"
   },
   "canonicalUrl": "https://placestablesbeyond.com/langkawi.html",
-  "recordVersion": "1.13-review",
+  "recordVersion": "1.16",
   "firstHandScope": "Past self-funded stay; observations only, not a current inspection. Named current options are not personally verified venues, rooms or treatments."
 }

@@ -26,3 +26,17 @@
 
 /* v1.9 — image-led narrative, no journal captions */
 .gallery figure:last-child{grid-column:1/-1}.gallery figure:last-child img{aspect-ratio:16/9}.contextual-film{padding:0 5vw 3vw}.contextual-film video{max-height:65vh;object-fit:contain}.masthead{padding-top:clamp(1.5rem,3vw,3rem);padding-bottom:clamp(2rem,4vw,4rem)}
+
+/* v1.13 review: reader utility and accessible experience navigation */
+.experience-heading{padding:0 7vw 2rem}.experience-heading h2{font-size:clamp(2rem,4vw,4rem)}.breadcrumb{margin:0;padding:.5rem 5vw 1.2rem;font-size:.85rem}.feature-summary{max-width:65ch}.story ul{max-width:68ch;padding-left:1.3rem}.story li{margin-bottom:.65rem}.details p{max-width:75ch}.details dl{max-width:850px;gap:.75rem 1.5rem}.details dd{overflow-wrap:anywhere}@media(max-width:760px){.details dl{display:block}.details dt{margin-top:1rem}.details dd{margin-top:.25rem}.experience-heading{padding:0 7vw 1rem}}
+
+/* Single-column editorial reading width; paired and media layouts remain independent. */
+:root{--editorial-width:60vw;--editorial-gutter:7vw}
+.masthead .mast-copy,.hero-text .editorial-width{width:var(--editorial-width);max-width:100%;min-width:0}
+.hero-text .editorial-width>p:not(.eyebrow),.hero-text .editorial-width .feature-summary{max-width:none}
+.hero-text .editorial-width h1,.hero-text .editorial-width h2{overflow-wrap:break-word}
+.story,.details{width:var(--editorial-width);max-width:calc(100% - 2 * var(--editorial-gutter));margin-inline:var(--editorial-gutter) auto;padding-inline:0;min-width:0}
+.story p,.story ul,.details p,.details dl{max-width:none}
+.story,.details,.masthead .mast-copy,.hero-text .editorial-width{overflow-wrap:anywhere}
+.experience-heading h2{max-width:var(--editorial-width)}
+@media(max-width:760px){:root{--editorial-width:100%}.story,.details{width:calc(100% - 2 * var(--editorial-gutter))}.masthead .mast-copy,.hero-text .editorial-width{width:100%}}
