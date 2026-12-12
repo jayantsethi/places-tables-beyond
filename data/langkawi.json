@@ -48,5 +48,97 @@
   "firstHand": true,
   "perspectivePresentation": "editorial-themes",
   "brandKitVersion": "1.1",
-  "editorialCopyStatus": "approved"
+  "editorialCopyStatus": "approved",
+  "planningInformation": {
+    "verifiedAgainstPublicSourcesOn": "2026-12-12",
+    "distinction": "Researched current planning information; not a claim of firsthand use. Confirm current details with official sources.",
+    "propertyAddress": {
+      "streetAddress": "PT 313 Jalan Pantai Kok, Teluk Nibung",
+      "addressLocality": "Langkawi",
+      "postalCode": "07000",
+      "addressCountry": "MY"
+    },
+    "airport": {
+      "name": "Langkawi International Airport",
+      "iataCode": "LGK",
+      "distanceKm": 10.2,
+      "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/overview/",
+      "shuttleServiceListed": false
+    },
+    "accommodation": {
+      "categories": [
+        "Rainforest Junior Suite",
+        "Rainforest Villa",
+        "Ocean Front Villa",
+        "Grand Ocean Front Villa",
+        "Beach Villa",
+        "Kenari Villa",
+        "Mutiara Villa"
+      ],
+      "sources": [
+        "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/rooms/",
+        "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/rooms/villas/"
+      ]
+    },
+    "dining": [
+      {
+        "name": "Langkawi Kitchen",
+        "cuisine": "Asian",
+        "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/dining/"
+      },
+      {
+        "name": "The Beach Grill",
+        "cuisine": "International",
+        "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/dining/"
+      },
+      {
+        "name": "Hai Yan",
+        "cuisine": "Chinese",
+        "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/dining/"
+      },
+      {
+        "name": "Horizon Lounge & Bar",
+        "cuisine": "Asian; adults-only",
+        "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/dining/"
+      }
+    ],
+    "spa": {
+      "name": "The Ritz-Carlton Spa",
+      "overwaterPavilions": 6,
+      "publishedOptions": [
+        "Lulur Hammam Experience",
+        "Bubu Spa Suite"
+      ],
+      "sources": [
+        "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/experiences/",
+        "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/spa/",
+        "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/experiences/planning-your-trip/"
+      ]
+    },
+    "pools": {
+      "names": [
+        "Horizon Pool",
+        "The Beach Grill Pool",
+        "Children’s Pool at Ritz Kids"
+      ],
+      "source": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/experiences/"
+    },
+    "nearbyAttraction": {
+      "name": "Seven Wells Waterfall",
+      "alternateName": "Telaga Tujuh",
+      "source": "https://panoramalangkawi.com/telaga-tujuh/"
+    },
+    "whatToKnow": {
+      "bestSuitedTo": "A slower beach break with time for dining and the spa.",
+      "beforeBooking": [
+        "Compare room outlook and pool access.",
+        "Confirm current menus and dietary options, restaurant and spa bookings, closures and accessibility with the resort."
+      ],
+      "nearbyTip": "Check weather, trail access and conditions before visiting Seven Wells Waterfall."
+    },
+    "factType": "researched public planning facts"
+  },
+  "canonicalUrl": "https://placestablesbeyond.com/langkawi.html",
+  "recordVersion": "1.13-review",
+  "firstHandScope": "Past self-funded stay; observations only, not a current inspection. Named current options are not personally verified venues, rooms or treatments."
 }

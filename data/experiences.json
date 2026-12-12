@@ -1,0 +1,19 @@
+{
+  "version": "1.13-review",
+  "publicationStatus": "draft-pending-approval",
+  "website": "https://placestablesbeyond.com/",
+  "territories": [
+    "Places",
+    "Tables",
+    "Beyond"
+  ],
+  "experiences": [
+    {
+      "id": "ritz-carlton-langkawi",
+      "territory": "Places",
+      "title": "The Ritz-Carlton, Langkawi",
+      "url": "https://placestablesbeyond.com/langkawi.html",
+      "recordUrl": "https://placestablesbeyond.com/data/langkawi.json"
+    }
+  ]
+}

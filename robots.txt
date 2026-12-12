@@ -1,4 +1,14 @@
+# Proposed production policy; review release HTML is noindex.
 User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 User-agent: GPTBot
