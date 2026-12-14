@@ -6,8 +6,8 @@
     "locality": "Langkawi",
     "country": "Malaysia"
   },
-  "status": "release-review",
-  "publicationApproved": false,
+  "status": "approved",
+  "publicationApproved": true,
   "perspectives": [
     {
       "theme": "Hospitality",

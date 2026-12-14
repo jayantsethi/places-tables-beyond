@@ -6,8 +6,8 @@
     "locality": "Lusail (Doha area)",
     "country": "Qatar"
   },
-  "status": "release-review",
-  "publicationApproved": false,
+  "status": "approved",
+  "publicationApproved": true,
   "firstHand": true,
   "brandKitVersion": "1.1",
   "perspectivePresentation": "editorial-themes",

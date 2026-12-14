@@ -1,6 +1,6 @@
 {
   "version": "D47-RC1",
-  "publicationStatus": "release-review",
+  "publicationStatus": "approved",
   "website": "https://placestablesbeyond.com/",
   "territories": [
     "Places",
@@ -14,7 +14,7 @@
       "title": "The Ritz-Carlton, Langkawi",
       "url": "https://placestablesbeyond.com/langkawi.html",
       "recordUrl": "https://placestablesbeyond.com/data/langkawi.json",
-      "publicationApproved": false
+      "publicationApproved": true
     },
     {
       "id": "alba",
@@ -22,7 +22,7 @@
       "title": "Alba, Doha",
       "url": "https://placestablesbeyond.com/alba.html",
       "recordUrl": "https://placestablesbeyond.com/data/alba.json",
-      "publicationApproved": false
+      "publicationApproved": true
     },
     {
       "id": "phong-nha",
@@ -30,8 +30,8 @@
       "title": "Five days in Phong Nha",
       "url": "https://placestablesbeyond.com/phong-nha.html",
       "recordUrl": "https://placestablesbeyond.com/data/phong-nha.json",
-      "publicationApproved": false
+      "publicationApproved": true
     }
   ],
-  "publicationApproved": false
+  "publicationApproved": true
 }
