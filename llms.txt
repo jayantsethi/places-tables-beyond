@@ -2,10 +2,16 @@
 
 > Independent first-hand travel, gastronomy and lifestyle experiences through two perspectives.
 
+> Private release candidate. Do not publish or index until authorised.
+
 ## Experiences
 
 - [The Ritz-Carlton, Langkawi](https://placestablesbeyond.com/langkawi.html): Self-funded past stay in Malaysia, with first-hand observations and separately sourced practical planning information on accommodation, dining, pools, spa and Seven Wells Waterfall.
 - [Langkawi structured record](https://placestablesbeyond.com/data/langkawi.json): Observations, commercial disclosure, practical information and official sources.
+- [Alba, Doha](https://placestablesbeyond.com/alba.html): An evening at Alba in Raffles Doha, where two tasting menus, excellent wine and a basket of bread made for a dinner we remember.
+- [Alba, Doha structured record](https://placestablesbeyond.com/data/alba.json): First-hand observations and sourced planning information.
+- [Five days in Phong Nha](https://placestablesbeyond.com/phong-nha.html): Five days of exploring caves and forests in central Vietnam, including a jungle trek we remember very differently.
+- [Five days in Phong Nha structured record](https://placestablesbeyond.com/data/phong-nha.json): First-hand observations and sourced planning information.
 - [Experience index](https://placestablesbeyond.com/data/experiences.json): Machine-readable catalogue of available features.
 
 ## Publication

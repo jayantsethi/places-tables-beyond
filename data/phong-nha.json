@@ -1,0 +1,181 @@
+{
+  "id": "phong-nha",
+  "title": "Five days in Phong Nha",
+  "territory": "Beyond",
+  "destination": {
+    "locality": "Phong Nha",
+    "country": "Vietnam"
+  },
+  "status": "release-review",
+  "publicationApproved": false,
+  "firstHand": true,
+  "brandKitVersion": "1.1",
+  "perspectivePresentation": "editorial-themes",
+  "commercialDisclosure": {
+    "funding": "self-funded",
+    "statement": "Experienced first-hand. Independently chosen and self-funded."
+  },
+  "perspectives": [
+    {
+      "theme": "Locally hosted adventure",
+      "observations": [
+        "Farmstay organised accommodation and outings",
+        "Villa upgrade and invitation to staff gathering",
+        "Multiple cave visits, boat trip and mud bath",
+        "Rain delayed private guided jungle trek"
+      ],
+      "attribution": "shared first-hand recollection"
+    },
+    {
+      "theme": "Forest trek",
+      "observations": [
+        "Two guides and two guests",
+        "Estimated 12–13 km and eight hours",
+        "River crossings, rocky climbs and guided cave swim",
+        "One felt apprehensive; the other went further into the cave",
+        "Guides prepared barbecue and vegetarian meal"
+      ],
+      "attribution": "first-hand recollection; exact route unverified"
+    },
+    {
+      "theme": "Value and willingness to repeat",
+      "observations": [
+        "Trek physically demanding",
+        "Rushed to airport after excursion",
+        "One would trek again, the other does not think they would repeat the trek; a simpler trek was discussed",
+        "Both found the trip excellent value"
+      ],
+      "attribution": "first-hand recollection; differentiated views without labels"
+    }
+  ],
+  "media": [
+    "assets/images/phong-pool.webp",
+    "assets/images/phong-rice-fields.webp",
+    "assets/images/phong-meal.webp",
+    "assets/images/phong-cave.webp",
+    "assets/images/phong-cave-column.webp",
+    "assets/images/phong-river.webp",
+    "assets/images/phong-limestone-detail.webp",
+    "assets/images/phong-ducks.webp",
+    "assets/images/phong-jungle.webp",
+    "assets/images/phong-crossing.webp",
+    "assets/images/phong-cave-mouth.webp",
+    "assets/images/phong-trek-landscape.webp",
+    "assets/images/phong-karst-cliffs.webp",
+    "assets/images/phong-pool-approach.webp",
+    "assets/images/phong-inside-cave.webp",
+    "assets/images/phong-forest-lunch.webp",
+    "assets/images/phong-forest-stream.webp"
+  ],
+  "planningInformation": [
+    {
+      "label": "Where",
+      "text": "Phong Nha, central Vietnam, is a gateway to Phong Nha-Ke Bang National Park. The limestone landscape is part of a UNESCO World Heritage property now shared with Hin Nam No National Park in Laos. UNESCO listing.",
+      "sourceLinks": [
+        "https://whc.unesco.org/en/list/951"
+      ]
+    },
+    {
+      "label": "Our base",
+      "text": "Phong Nha Farmstay arranged our stay and excursions. Its published accommodation includes rooms, suites and villas, and its restaurant offers local and international dishes. Confirm dietary needs and room availability.",
+      "sourceLinks": [
+        "https://phongnhafarmstay.com/",
+        "https://phongnhafarmstay.com/restaurant-bar/"
+      ]
+    },
+    {
+      "label": "Getting there",
+      "text": "Ask the Farmstay about the most convenient transfer for your route. Dong Hoi is the nearest regional air and rail gateway, about 45 km from Phong Nha according to Vietnam Tourism. The Farmstay can advise on transport, including bus and train arrangements. Transport guidance.",
+      "sourceLinks": [
+        "https://vietnam.travel/place-to-go/north-central-coast/phong-nha/",
+        "https://phongnhafarmstay.com/transport/"
+      ]
+    },
+    {
+      "label": "Choosing activities",
+      "text": "The Farmstay publishes national park recommendations and guided trekking options, including developed caves and longer forest outings. Ask which route suits your interests and experience.",
+      "sourceLinks": [
+        "https://phongnhafarmstay.com/national-park-tour/",
+        "https://phongnhafarmstay.com/light-trekking/"
+      ]
+    },
+    {
+      "label": "Duration and difficulty",
+      "text": "Our private trek took about eight hours and, as we remember it, covered roughly 12–13 km. Distances vary by route. Ask about terrain, elevation, swimming, fitness requirements and shorter alternatives.",
+      "sourceLinks": [
+        "https://phongnhafarmstay.com/light-trekking/"
+      ]
+    },
+    {
+      "label": "Season and preparation",
+      "text": "We visited in September 2022; rain delayed the trek. Vietnam Tourism recommends March to August for generally better conditions. The flood-prone months from September to December can disrupt cave and trek access. Conditions vary by route, so confirm current access and weather directly with your guide or the Farmstay. Use qualified guides, follow their safety instructions and confirm equipment, footwear, swimming requirements, dry clothes and food arrangements. Never enter unapproved caves or water on your own.",
+      "sourceLinks": [
+        "https://vietnam.travel/things-to-do/phong-nha-beneath-mountains-lies-another-world/",
+        "https://vietnam.travel/place-to-go/north-central-coast/phong-nha/",
+        "https://phongnhafarmstay.com/light-trekking/"
+      ]
+    },
+    {
+      "label": "Pricing and booking",
+      "text": "Check Farmstay rates and tour options. Confirm private or group pricing, transfers, meals, equipment and weather-related cancellation terms.",
+      "sourceLinks": [
+        "https://phongnhafarmstay.com/",
+        "https://phongnhafarmstay.com/light-trekking/"
+      ]
+    },
+    {
+      "label": "Before travelling",
+      "text": "Allow flexibility for rain and avoid scheduling a demanding excursion immediately before your flight. Ask about current access and transport before booking.",
+      "sourceLinks": [
+        "https://phongnhafarmstay.com/transport/",
+        "https://vietnam.travel/place-to-go/north-central-coast/phong-nha/"
+      ]
+    }
+  ],
+  "researchSources": [
+    {
+      "url": "https://whc.unesco.org/en/list/951",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://phongnhafarmstay.com/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://phongnhafarmstay.com/transport/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://phongnhafarmstay.com/national-park-tour/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://phongnhafarmstay.com/light-trekking/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://phongnhafarmstay.com/restaurant-bar/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://vietnam.travel/place-to-go/north-central-coast/phong-nha/",
+      "reviewedOn": "2026-12-13",
+      "type": "Vietnam Tourism search excerpt retrieved 13 Dec; approx. gateway distance and flood-prone Sep–Dec; direct page blocked"
+    },
+    {
+      "url": "https://vietnam.travel/things-to-do/phong-nha-beneath-mountains-lies-another-world/",
+      "reviewedOn": "2026-12-13",
+      "type": "Vietnam Tourism search excerpt retrieved 13 Dec; March–August recommendation; direct page blocked"
+    }
+  ],
+  "editorialCopyStatus": "founder-approved",
+  "canonicalUrl": "https://placestablesbeyond.com/phong-nha.html",
+  "firstHandScope": "First-hand narrative and preferences; What to Know contains separately researched public information.",
+  "version": "D47-RC1"
+}

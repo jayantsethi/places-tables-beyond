@@ -1,0 +1,130 @@
+{
+  "id": "alba",
+  "title": "Alba, Doha",
+  "territory": "Tables",
+  "destination": {
+    "locality": "Lusail (Doha area)",
+    "country": "Qatar"
+  },
+  "status": "release-review",
+  "publicationApproved": false,
+  "firstHand": true,
+  "brandKitVersion": "1.1",
+  "perspectivePresentation": "editorial-themes",
+  "commercialDisclosure": {
+    "funding": "self-funded",
+    "statement": "Experienced first-hand. Independently chosen and self-funded."
+  },
+  "perspectives": [
+    {
+      "theme": "Food and pairing",
+      "observations": [
+        "Four-course vegetarian and non-vegetarian tasting menus with overlapping courses",
+        "Champagne and wine pairing enjoyed",
+        "Bread, oil and aged balsamic memorable",
+        "Pumpkin risotto and steak less memorable than the opening courses",
+        "One diner enjoyed scallops"
+      ],
+      "attribution": "first-hand conversation; differentiated preferences without labels"
+    },
+    {
+      "theme": "Service and storytelling",
+      "observations": [
+        "Staff noticed how one diner used the cutlery and adjusted the table setting",
+        "Both would have welcomed more culinary context; one felt the food spoke for itself",
+        "Both recommend Alba"
+      ],
+      "attribution": "shared first-hand conversation, with one additional observation; no individual labels"
+    }
+  ],
+  "media": [
+    "assets/images/alba-dessert.webp",
+    "assets/images/alba-bite.webp",
+    "assets/images/alba-bread.webp",
+    "assets/images/alba-oil.webp",
+    "assets/images/alba-lattice.webp",
+    "assets/images/alba-main.webp",
+    "assets/images/alba-starter.webp",
+    "assets/images/alba-dessert-detail.webp",
+    "assets/images/alba-sweets.webp"
+  ],
+  "planningInformation": [
+    {
+      "label": "Location",
+      "text": "Alba, first floor, Raffles Doha, Katara Towers, Marina East Street, Lusail Marina District, Qatar. Hotel information.",
+      "sourceLinks": [
+        "https://www.raffles.com/doha/",
+        "https://www.raffles.com/doha/dining/alba/",
+        "https://guide.michelin.com/us/en/doha-region/doha_2433318/restaurant/alba-1213877"
+      ]
+    },
+    {
+      "label": "Cuisine and recognition",
+      "text": "Northern Italian-inspired fine dining. Alba holds one Michelin star; see the Michelin Guide listing.",
+      "sourceLinks": [
+        "https://guide.michelin.com/us/en/doha-region/doha_2433318/restaurant/alba-1213877",
+        "https://www.raffles.com/doha/dining/alba/"
+      ]
+    },
+    {
+      "label": "Menus",
+      "text": "At our visit, Alba offered four- and seven-course tasting menus, with vegetarian and non-vegetarian choices and wine pairing. Check the current menus for dietary requirements and pairing options. A separate chef’s table is advertised.",
+      "sourceLinks": [
+        "https://www.raffles.com/doha/dining/alba/"
+      ]
+    },
+    {
+      "label": "Atmosphere and occasion",
+      "text": "A formal dining setting within Raffles Doha, well suited to an occasion meal or an unhurried dinner for two. Ask about table options and seating when reserving.",
+      "sourceLinks": []
+    },
+    {
+      "label": "Dress and opening",
+      "text": "The restaurant’s published dress code is smart elegant. Its site lists dinner Tuesday to Saturday, 6–11 pm; confirm current opening days and reservation times directly.",
+      "sourceLinks": [
+        "https://www.raffles.com/doha/dining/alba/"
+      ]
+    },
+    {
+      "label": "Pricing",
+      "text": "Michelin Guide price category : four Qatari riyal symbols. Check the official menu and reservations for current prices, wine pairings and charges.",
+      "sourceLinks": [
+        "https://guide.michelin.com/us/en/doha-region/doha_2433318/restaurant/alba-1213877",
+        "https://www.raffles.com/doha/dining/alba/"
+      ]
+    },
+    {
+      "label": "Before booking",
+      "text": "Confirm vegetarian and non-vegetarian menus are available on your chosen evening. Allow time for the tasting menu and check separate chef’s table booking terms.",
+      "sourceLinks": [
+        "https://www.raffles.com/doha/dining/alba/"
+      ]
+    }
+  ],
+  "researchSources": [
+    {
+      "url": "https://www.raffles.com/doha/dining/alba/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://guide.michelin.com/us/en/doha-region/doha_2433318/restaurant/alba-1213877",
+      "reviewedOn": "2026-12-13",
+      "type": "external listing; four-riyal category confirmed in independent audit; direct retrieval challenged on 13 Dec"
+    },
+    {
+      "url": "https://www.raffles.com/doha/",
+      "reviewedOn": "2026-12-13",
+      "type": "external public information; published offerings not guaranteed current"
+    },
+    {
+      "url": "https://guide.michelin.com/qa/en/article/dining-out/michelin-guide-inspectors-experience-alba-doha",
+      "reviewedOn": "2026-12-13",
+      "type": "Michelin inspector feature; source for architectural context and award cited in audit"
+    }
+  ],
+  "editorialCopyStatus": "founder-approved",
+  "canonicalUrl": "https://placestablesbeyond.com/alba.html",
+  "firstHandScope": "First-hand narrative and preferences; What to Know contains separately researched public information.",
+  "version": "D47-RC1"
+}

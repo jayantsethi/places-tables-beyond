@@ -6,8 +6,8 @@
     "locality": "Langkawi",
     "country": "Malaysia"
   },
-  "status": "approved-for-publication",
-  "publicationApproved": true,
+  "status": "release-review",
+  "publicationApproved": false,
   "perspectives": [
     {
       "theme": "Hospitality",
@@ -50,7 +50,10 @@
     "assets/images/sunset.webp",
     "assets/videos/beach.mp4",
     "assets/videos/rainforest.mp4",
-    "assets/videos/spa-walkway.mp4"
+    "assets/videos/spa-walkway.mp4",
+    "assets/images/langkawi-new-framed-view.webp",
+    "assets/images/langkawi-new-waterfall.webp",
+    "assets/images/langkawi-new-dinner.webp"
   ],
   "commercialDisclosure": {
     "funding": "self-funded",
@@ -150,6 +153,7 @@
     "factType": "researched public planning facts"
   },
   "canonicalUrl": "https://placestablesbeyond.com/langkawi.html",
-  "recordVersion": "1.16",
-  "firstHandScope": "Past self-funded stay; observations only, not a current inspection. Named current options are not personally verified venues, rooms or treatments."
+  "recordVersion": "audit-amended-v6-review",
+  "firstHandScope": "Past self-funded stay; observations only, not a current inspection. Named current options are not personally verified venues, rooms or treatments.",
+  "version": "D47-RC1"
 }
