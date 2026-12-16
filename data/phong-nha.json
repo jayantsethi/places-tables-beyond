@@ -6,7 +6,7 @@
     "locality": "Phong Nha",
     "country": "Vietnam"
   },
-  "status": "approved",
+  "status": "approved-for-publication",
   "publicationApproved": true,
   "firstHand": true,
   "brandKitVersion": "1.1",
@@ -177,5 +177,5 @@
   "editorialCopyStatus": "founder-approved",
   "canonicalUrl": "https://placestablesbeyond.com/phong-nha.html",
   "firstHandScope": "First-hand narrative and preferences; What to Know contains separately researched public information.",
-  "version": "D47-RC1"
+  "version": "D47-RC2-production"
 }
